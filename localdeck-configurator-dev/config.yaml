@@ -4,7 +4,7 @@ slug: "localdeck-configurator-dev"
 panel_icon: "mdi:dialpad"
 
 image: ghcr.io/localbytes/hass-localdeck-configurator
-version: 0.8-64-ge325a89
+version: 0.8-65-g07a423e
 stage: experimental
 arch: [aarch64, amd64]
 init: false
